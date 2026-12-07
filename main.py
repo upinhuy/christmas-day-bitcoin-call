@@ -12,7 +12,7 @@ import os
 ENTRY = (
     "Bitcoin is near $47,000 on 7 December 2026 after a brutal week: "
     "it closed 3 December near $58,900, fell to a low of $40,953 "
-    "\u2014 lowest since January 2024 \u2014 then bounced ~7%, "
+    "- lowest since January 2024 - then bounced ~7%, "
     "down ~21% in a week.\n"
     "\n"
     "Three drivers decide it. First, ETF flows: $1.38bn left US spot "
@@ -24,7 +24,7 @@ ENTRY = (
     "A pause in selling lets price recover fast; thin December "
     "liquidity cuts both ways.\n"
     "\n"
-    "Call: $52,000 on Christmas Day 2026, range $44,000\u2013$58,000, "
+    "Call: $52,000 on Christmas Day 2026, range $44,000-$58,000, "
     "confidence 55%. Wrong if ETF outflows top $500m a day again or "
     "BTC breaks below $41,000."
 )
